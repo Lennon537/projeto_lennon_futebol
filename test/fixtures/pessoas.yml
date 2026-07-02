@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  nome: MyString
+  altura: 9.99
+  telefone: MyString
+  email: MyString
+  data_nascimento: 2026-06-29
+
+two:
+  nome: MyString
+  altura: 9.99
+  telefone: MyString
+  email: MyString
+  data_nascimento: 2026-06-29

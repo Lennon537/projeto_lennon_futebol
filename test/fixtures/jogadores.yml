@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  pessoa: one
+  posicao: MyString
+  numero_camisa: 1
+
+two:
+  pessoa: two
+  posicao: MyString
+  numero_camisa: 1

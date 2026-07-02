@@ -1,0 +1,12 @@
+<h1>Lista de Jogadores</h1>
+
+<ul>
+  <% @jogadores.each do |jogador| %>
+    <li>
+      <strong>Posição:</strong> <%= jogador.posicao %> - 
+      <strong>Camisa:</strong> <%= jogador.numero_camisa %>
+      
+      (<%= link_to 'Ver Detalhes', "/jogadores/#{jogador.id}" %>)
+    </li>
+  <% end %>
+</ul>
